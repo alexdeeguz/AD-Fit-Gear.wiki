@@ -1,6 +1,6 @@
 Welcome to the AD-Fit-Gear wiki!
 
-[MVP]()
+*[MVP]()
 [Schema]()
 [Sample State]()
 [Frontend routes and components]()
