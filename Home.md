@@ -1,6 +1,6 @@
 Welcome to the AD-Fit-Gear wiki!
 
-[AD Fit Gear] (https://github.com/alexdeeguz/AD-Fit-Gear/wiki)
+[AD Fit Gear](https://github.com/alexdeeguz/AD-Fit-Gear/wiki)
 * [MVP]()
 * [Schema]()
 * [Sample State]()
