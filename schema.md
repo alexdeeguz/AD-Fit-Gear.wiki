@@ -10,7 +10,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
-## CartItems
+## Cart Items
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
