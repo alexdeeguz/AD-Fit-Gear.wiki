@@ -34,7 +34,7 @@
 | name        | string    | not null              |
 | price       | float     | not null              |
 | description | string    |                       |
-| category_id | string    | not null              |
+| category_id | integer   | not null              |
 
 ## Category
 
@@ -50,6 +50,8 @@
 | id          | integer   | not null, primary key |
 | rating      | integer   | not null              |
 | body        | string    |                       |
+| user_id     | integer   | not null              |
+| product_id  | integer   | not null              |
 
 
 
