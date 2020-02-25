@@ -12,11 +12,17 @@
 
 ## CartItems
 
+| column name | data type |        details        |
+|:-----------:|:---------:|:---------------------:|
+| id          | integer   | not null, primary key |
+| product_id  | integer   | not null              |
+| cart_id     | integer   | not null              |
+
 ## Cart
 
 ## Products 
 
-| column name | data type | details               |
+| column name | data type |       details         |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
