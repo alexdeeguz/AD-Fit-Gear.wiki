@@ -20,6 +20,10 @@
 
 ## Cart
 
+| column name | data type |        details        |
+|:-----------:|:---------:|:---------------------:|
+| id          | integer   | not null, primary key |
+
 ## Products 
 
 | column name | data type |       details         |
