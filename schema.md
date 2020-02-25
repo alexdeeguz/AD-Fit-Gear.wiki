@@ -17,6 +17,7 @@
 | id          | integer   | not null, primary key |
 | product_id  | integer   | not null              |
 | cart_id     | integer   | not null              |
+| quantity    | integer   | not null              |
 
 ## Cart
 
