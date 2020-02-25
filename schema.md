@@ -32,9 +32,16 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
-| type        | string    | not null              |
 | price       | float     | not null              |
 | description | string    |                       |
+| category_id | string    | not null              |
+
+## Category
+
+| column name | data type |       details         |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
 
 ## Reviews
 
