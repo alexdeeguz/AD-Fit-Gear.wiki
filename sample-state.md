@@ -1,4 +1,5 @@
-``` ...javascript {
+``` ...javascript 
+{
     entities: {
         users: {
             1: {
@@ -79,4 +80,4 @@
     errors: {
         login: ["Incorrect username/password combination"]
     }
-} 
+}
