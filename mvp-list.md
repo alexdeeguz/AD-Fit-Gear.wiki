@@ -4,10 +4,21 @@
 
 ### 2. Account creation and login
 
+  * Users can register, log in, and log out
+  * Users can use a demo login 
+  * Users can't use certain features without logging in (browsing store) 
+  
 ### 3. Product Listings
+   
+  * Products are listed for sale and are organized by category
+  * Users can view product listings by category or view individual product listings
 
 ### 4. Shopping Cart
 
+  * Users can add and update items in their cart
+
 ### 5. Comments/Reviews
+
+  * 
 
 ### 6. Search
