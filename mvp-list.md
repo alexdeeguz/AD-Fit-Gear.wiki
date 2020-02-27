@@ -19,6 +19,6 @@
 
 ### 5. Comments/Reviews
 
-  * 
+  * Users can rate product listings and leave comments
 
 ### 6. Search
