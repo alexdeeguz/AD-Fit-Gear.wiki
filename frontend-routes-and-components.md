@@ -21,3 +21,6 @@ The following routes will render their components:
   * CategoryProductIndexItem
 * /categories/:id/product/:id
   * ProductShow
+* /cart/:id
+  * CartShow
+  * CartItem
