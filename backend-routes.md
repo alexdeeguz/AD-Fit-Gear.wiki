@@ -3,18 +3,18 @@
 
 ## API Endpoints
 ### Users
-* POST /api/users
+* POST /api/users - sign up
 ### Session
-* POST /api/session
-* DELETE /api/session
+* POST /api/session - log in 
+* DELETE /api/session - log out
 ### Categories
-* GET /api/categories
+* GET /api/categories - returns product categories
 ### Products
-* GET /api/categories/:categoryId/products
-* GET /api/categories/:categoryId/products/:productId
+* GET /api/categories/:categoryId/products - returns products for a specific category
+* GET /api/categories/:categoryId/products/:productId - returns a specific product
 ### Cart Items
-* GET /api/cart_items
-* POST /api/cart_items
-* PATCH /api/cart_items/:id
-* DELETE /api/cart_items/:id
+* GET /api/cart_items - returns items in shopping cart
+* POST /api/cart_items - add item to shopping cart
+* PATCH /api/cart_items/:id - edit item/quantity in shopping cart
+* DELETE /api/cart_items/:id - remove item from shopping cart
 
