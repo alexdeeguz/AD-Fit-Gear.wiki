@@ -19,7 +19,7 @@
 | cart_id     | integer   | not null              |
 | quantity    | integer   | not null              |
 
-## Cart
+## Carts
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
@@ -36,7 +36,7 @@
 | description | string    |                       |
 | category_id | integer   | not null              |
 
-## Category
+## Categories
 
 | column name | data type |       details         |
 |-------------|-----------|-----------------------|
