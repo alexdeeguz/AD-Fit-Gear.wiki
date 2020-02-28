@@ -5,4 +5,4 @@ Welcome to the AD-Fit-Gear wiki!
 * [Schema](https://github.com/alexdeeguz/AD-Fit-Gear/wiki/schema)
 * [Sample State](https://github.com/alexdeeguz/AD-Fit-Gear/wiki/sample-state)
 * [Frontend routes and components](https://github.com/alexdeeguz/AD-Fit-Gear/wiki/frontend-routes-and-components)
-* [Backend routes]()
+* [Backend routes](https://github.com/alexdeeguz/AD-Fit-Gear/wiki/backend-routes)
