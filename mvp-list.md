@@ -18,9 +18,10 @@ ADFitGear, a BMFitGear clone, is an e-commerce store where users can view and bu
 
   * Users can add and update items in their cart
 
-### 5. Comments/Reviews
+### 5. Ratings/Reviews
 
-  * Users can rate product listings and leave comments
+  * Users can rate product listings
+  * Users can write reviews for product listings
 
 ### 6. Search
 ### 7. Production README
