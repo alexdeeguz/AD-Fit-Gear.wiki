@@ -16,10 +16,10 @@ The following routes will render their components:
 * /categories
   * CategoryIndex
   * CategoryIndexItem
-* /categories/:id
+* /categories/:id/products
   * CategoryProductIndex
   * CategoryProductIndexItem
-* /categories/:id/product/:id
+* /categories/:id/products/:id
   * ProductShow
 * /cart/:id
   * CartShow
