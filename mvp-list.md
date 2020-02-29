@@ -1,3 +1,5 @@
+Welcome to the ADFitGear wiki!
+
 # MVP LIST
 
 ### 1. Hosting on Heroku
