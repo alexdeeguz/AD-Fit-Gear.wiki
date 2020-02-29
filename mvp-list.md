@@ -1,4 +1,5 @@
 # MVP LIST
+ADFitGear, a BMFitGear clone, is an e-commerce store where users can view and buy product listings for fitness gear and apparel.
 
 ### 1. Hosting on Heroku
 
