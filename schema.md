@@ -9,6 +9,9 @@
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+
 ## `Cart Items`
 
 | column name | data type |        details        |
@@ -18,12 +21,17 @@
 | `cart_id`     | integer   | not null              |
 | `quantity`    | integer   | not null              |
 
+* `product_id` references `products`
+* `cart_id` references `carts`
+
 ## `Carts`
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
 | `id`        | integer   | not null, primary key |
 | `user_id`   | integer   | not null              |
+
+* `user_id` references `users`
 
 ## `Products` 
 
@@ -34,6 +42,8 @@
 | `price`       | float     | not null              |
 | `description` | string    |                       |
 | `category_id` | integer   | not null              |
+
+* `category_id` references `categories`
 
 ## `Categories`
 
@@ -51,6 +61,9 @@
 | `body`        | string    |                       |
 | `user_id`     | integer   | not null              |
 | `product_id`  | integer   | not null              |
+
+* `user_id` references `users`
+* `product_id` references `products`
 
 
 
