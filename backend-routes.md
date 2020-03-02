@@ -13,8 +13,8 @@
 * GET /api/categories/:categoryId/products - returns products for a specific category
 * GET /api/categories/:categoryId/products/:productId - returns a specific product
 ### Cart Items
-* GET /api/cart_items - returns items in shopping cart
-* POST /api/cart_items - add item to shopping cart
+* GET /api/cartItems - returns items in shopping cart
+* POST /api/cartItems - add item to shopping cart
 * PATCH /api/cart_items/:id - edit item/quantity in shopping cart
 * DELETE /api/cart_items/:id - remove item from shopping cart
 
