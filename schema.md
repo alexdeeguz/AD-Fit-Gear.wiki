@@ -1,7 +1,7 @@
 # Database Schema
 
 
-## Users
+## `Users`
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -9,7 +9,7 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 
-## Cart Items
+## `Cart Items`
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
@@ -18,14 +18,14 @@
 | cart_id     | integer   | not null              |
 | quantity    | integer   | not null              |
 
-## Carts
+## `Carts`
 
 | column name | data type |        details        |
 |:-----------:|:---------:|:---------------------:|
 | id          | integer   | not null, primary key |
 | user_id  | integer   | not null              |
 
-## Products 
+## `Products` 
 
 | column name | data type |       details         |
 |-------------|-----------|-----------------------|
@@ -35,14 +35,14 @@
 | description | string    |                       |
 | category_id | integer   | not null              |
 
-## Categories
+## `Categories`
 
 | column name | data type |       details         |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 
-## Reviews
+## `Reviews`
 
 | column name | data type |       details         |
 |-------------|-----------|-----------------------|
