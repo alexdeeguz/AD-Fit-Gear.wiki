@@ -19,6 +19,7 @@
 | `id`          | integer   | not null, primary key |
 | `product_id`  | integer   | not null              |
 | `cart_id`     | integer   | not null              |
+| `size`        | string    |                       |
 | `quantity`    | integer   | not null              |
 
 * `product_id` references `products`
