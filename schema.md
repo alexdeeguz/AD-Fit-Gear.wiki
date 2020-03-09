@@ -1,8 +1,8 @@
 # Database Schema
 
 
-## `Users`
-| column name     | data type | details                   |
+## `users`
+| column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
@@ -12,9 +12,9 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-## `Cart Items`
+## `cart_items`
 
-| column name | data type |        details        |
+| column_name | data_type |        details        |
 |:-----------:|:---------:|:---------------------:|
 | `id`          | integer   | not null, primary key |
 | `product_id`  | integer   | not null              |
@@ -25,18 +25,18 @@
 * `product_id` references `products`
 * `cart_id` references `carts`
 
-## `Carts`
+## `carts`
 
-| column name | data type |        details        |
+| column_name | data_type |        details        |
 |:-----------:|:---------:|:---------------------:|
 | `id`        | integer   | not null, primary key |
 | `user_id`   | integer   | not null              |
 
 * `user_id` references `users`
 
-## `Products` 
+## `products` 
 
-| column name | data type |       details         |
+| column_name | data_type |       details         |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null              |
@@ -46,16 +46,16 @@
 
 * `category_id` references `categories`
 
-## `Categories`
+## `categories`
 
-| column name | data type |       details         |
+| column_name | data_type |       details         |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `name`        | string    | not null              |
 
-## `Reviews`
+## `reviews`
 
-| column name | data type |       details         |
+| column_name | data_type |       details         |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `rating`      | integer   | not null              |
